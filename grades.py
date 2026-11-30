@@ -4,13 +4,13 @@
 def letter_grade(score):
     if score < 0 or score > 100:
         raise ValueError("score must be between 0 and 100")
-    if score > 90:
+    if score >= 90:
         return "A"
-    if score > 75:
+    if score >= 75:
         return "B"
-    if score > 60:
+    if score >= 60:
         return "C"
-    if score > 40:
+    if score >= 40:
         return "D"
     return "F"
 
